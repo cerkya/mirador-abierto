@@ -1,0 +1,50 @@
+{
+  "empresa": {
+    "nit": "890903938",
+    "dv": "8",
+    "nombre": "BANCOLOMBIA S.A.",
+    "ciudad": "MEDELLIN",
+    "desde": "1945-01-24",
+    "estado": "ACTIVA",
+    "renovado": "2026"
+  },
+  "veredicto": "sfc",
+  "fuentes": [
+    {
+      "id": "rues",
+      "nombre": "RUES · Cámara de Comercio",
+      "estado": "ok",
+      "detalle": "Activa, renovó en 2026 · MEDELLIN"
+    },
+    {
+      "id": "superfinanciera",
+      "nombre": "Superfinanciera",
+      "estado": "ok",
+      "detalle": "La vigila la Superfinanciera."
+    },
+    {
+      "id": "supersolidaria",
+      "nombre": "Supersolidaria",
+      "estado": "no_aparece",
+      "detalle": "No está en este registro."
+    },
+    {
+      "id": "fogafin",
+      "nombre": "Fogafín / Fogacoop · seguro de depósitos",
+      "estado": "ok",
+      "detalle": "Sus ahorros tienen seguro de depósitos."
+    },
+    {
+      "id": "sic",
+      "nombre": "SIC · sanciones",
+      "estado": "ok",
+      "detalle": "No tiene multas registradas. Se busca solo por el nombre."
+    },
+    {
+      "id": "secop_multas",
+      "nombre": "SECOP · multas",
+      "estado": "alerta",
+      "detalle": "2 multas registradas, la última en 2025."
+    }
+  ]
+}

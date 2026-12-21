@@ -1,0 +1,26 @@
+{
+  "fecha": "2026-11-27",
+  "fuente": "corabastos-boletin",
+  "items": [
+    {
+      "producto": "Papa pastusa",
+      "presentacion": "Bulto 50 kg",
+      "cantidad": 50,
+      "precioExtra": 120000,
+      "precioPrimera": 110000,
+      "libraExtra": 1200,
+      "libraPrimera": 1100,
+      "variacion": "sube"
+    },
+    {
+      "producto": "Huevo AA",
+      "presentacion": "Cubeta 30 unidades",
+      "cantidad": 30,
+      "precioExtra": null,
+      "precioPrimera": 15000,
+      "libraExtra": null,
+      "libraPrimera": null,
+      "variacion": null
+    }
+  ]
+}

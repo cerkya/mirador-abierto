@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="mirador-test">
+  <node id="1" version="1" lat="4.6" lon="-74.091"/>
+  <node id="2" version="1" lat="4.6" lon="-74.08"/>
+  <node id="3" version="1" lat="4.611" lon="-74.08"/>
+  <node id="4" version="1" lat="4.611" lon="-74.091"/>
+  <node id="5" version="1" lat="4.62" lon="-74.1"/>
+  <node id="6" version="1" lat="4.62" lon="-74.099"/>
+  <node id="7" version="1" lat="4.621" lon="-74.099"/>
+  <node id="9" version="1" lat="4.604" lon="-74.086"/>
+  <node id="10" version="1" lat="4.604" lon="-74.085"/>
+  <node id="11" version="1" lat="4.605" lon="-74.085"/>
+  <node id="12" version="1" lat="4.605" lon="-74.086"/>
+  <node id="20" version="1" lat="4.6095" lon="-74.0905"/>
+  <node id="21" version="1" lat="4.6095" lon="-74.09"/>
+  <node id="22" version="1" lat="4.61" lon="-74.09"/>
+  <node id="23" version="1" lat="4.61" lon="-74.0905"/>
+  <node id="30" version="1" lat="4.62" lon="-74.07"/>
+  <node id="31" version="1" lat="4.62" lon="-74.068"/>
+  <node id="32" version="1" lat="4.622" lon="-74.068"/>
+  <node id="33" version="1" lat="4.622" lon="-74.07"/>
+  <node id="34" version="1" lat="4.625" lon="-74.07"/>
+  <node id="35" version="1" lat="4.625" lon="-74.0697"/>
+  <node id="36" version="1" lat="4.6253" lon="-74.0697"/>
+  <node id="37" version="1" lat="4.6253" lon="-74.07"/>
+  <node id="38" version="1" lat="4.627" lon="-74.068"/>
+  <node id="39" version="1" lat="4.627" lon="-74.066"/>
+  <node id="40" version="1" lat="4.629" lon="-74.066"/>
+  <node id="41" version="1" lat="4.629" lon="-74.068"/>
+  <node id="42" version="1" lat="4.59" lon="-74.07"/>
+  <node id="43" version="1" lat="4.59" lon="-74.0697"/>
+  <node id="44" version="1" lat="4.5903" lon="-74.0697"/>
+  <node id="45" version="1" lat="4.5903" lon="-74.07"/>
+  <node id="46" version="1" lat="4.592" lon="-74.068"/>
+  <node id="47" version="1" lat="4.592" lon="-74.0665"/>
+  <node id="48" version="1" lat="4.5935" lon="-74.0665"/>
+  <node id="49" version="1" lat="4.5935" lon="-74.068"/>
+  <node id="50" version="1" lat="4.6307" lon="-74.0802"/>
+  <node id="51" version="1" lat="4.6307" lon="-74.0798"/>
+  <node id="52" version="1" lat="4.6311" lon="-74.0798"/>
+  <node id="53" version="1" lat="4.6311" lon="-74.0802"/>
+  <node id="54" version="1" lat="4.58" lon="-74.09"/>
+  <node id="55" version="1" lat="4.58" lon="-74.089"/>
+  <node id="56" version="1" lat="4.581" lon="-74.089"/>
+  <node id="57" version="1" lat="4.581" lon="-74.09"/>
+  <node id="120" version="1" lat="4.606" lon="-74.086">
+    <tag k="tourism" v="museum"/>
+    <tag k="name" v="Museo de Arte"/>
+  </node>
+  <node id="121" version="1" lat="4.615" lon="-74.085">
+    <tag k="amenity" v="library"/>
+    <tag k="name" v="Biblioteca Pública Norte"/>
+  </node>
+  <node id="122" version="1" lat="4.604" lon="-74.084">
+    <tag k="amenity" v="library"/>
+    <tag k="name" v="Biblioteca Central"/>
+  </node>
+  <node id="132" version="1" lat="4.626" lon="-74.072">
+    <tag k="leisure" v="park"/>
+    <tag k="name" v="Parque Famoso"/>
+    <tag k="wikidata" v="Q132"/>
+  </node>
+  <node id="150" version="1" lat="4.594" lon="-74.077">
+    <tag k="amenity" v="place_of_worship"/>
+    <tag k="name" v="Iglesia del Barrio"/>
+  </node>
+  <node id="151" version="1" lat="4.595" lon="-74.076">
+    <tag k="amenity" v="place_of_worship"/>
+    <tag k="name" v="Catedral Primada"/>
+    <tag k="wikidata" v="Q151"/>
+  </node>
+  <node id="160" version="1" lat="4.596" lon="-74.079">
+    <tag k="amenity" v="school"/>
+    <tag k="name" v="Colegio Distrital"/>
+  </node>
+  <node id="161" version="1" lat="4.596" lon="-74.078">
+    <tag k="amenity" v="bus_station"/>
+    <tag k="name" v="Portal Norte"/>
+  </node>
+  <node id="162" version="1" lat="4.596" lon="-74.075">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name" v="  Hospital   San  Ignacio "/>
+    <tag k="alt_name" v="San Ignacio;Hospital San Ignacio"/>
+    <tag k="short_name" v="HUSI"/>
+  </node>
+  <node id="163" version="1" lat="4.597" lon="-74.074">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Clínica del Norte"/>
+  </node>
+  <node id="164" version="1" lat="4.597" lon="-74.073">
+    <tag k="shop" v="convenience"/>
+    <tag k="name" v="Tienda Don Pepe"/>
+  </node>
+  <node id="165" version="1" lat="4.597" lon="-74.072">
+    <tag k="amenity" v="university"/>
+  </node>
+  <node id="170" version="1" lat="4.598" lon="-74.073">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="UMI"/>
+  </node>
+  <node id="171" version="1" lat="4.598" lon="-74.072">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="123 45"/>
+  </node>
+  <node id="172" version="1" lat="4.598" lon="-74.071">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Unidad  Médica"/>
+  </node>
+  <node id="180" version="1" lat="4.63" lon="-74.08">
+    <tag k="shop" v="mall"/>
+    <tag k="name" v="Centro Comercial Twin"/>
+  </node>
+  <node id="182" version="1" lat="4.632" lon="-74.075">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Clínica Doble"/>
+  </node>
+  <node id="183" version="1" lat="4.6333" lon="-74.075">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Clinica  Doble"/>
+  </node>
+  <node id="184" version="1" lat="4.642" lon="-74.075">
+    <tag k="amenity" v="clinic"/>
+    <tag k="name" v="Clínica Doble"/>
+  </node>
+  <node id="185" version="1" lat="4.64" lon="-74.065">
+    <tag k="place" v="neighbourhood"/>
+    <tag k="name" v="Chapinero"/>
+  </node>
+  <node id="186" version="1" lat="4.6493" lon="-74.065">
+    <tag k="place" v="neighbourhood"/>
+    <tag k="name" v="Chapinero"/>
+  </node>
+  <node id="187" version="1" lat="4.6445" lon="-74.065">
+    <tag k="place" v="suburb"/>
+    <tag k="name" v="Chapinero"/>
+  </node>
+  <node id="190" version="1" lat="4.8" lon="-74.08">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name" v="Hospital Lejano"/>
+  </node>
+  <node id="191" version="1" lat="5.53" lon="-73.36">
+    <tag k="amenity" v="hospital"/>
+    <tag k="name" v="Hospital Tunja"/>
+  </node>
+  <node id="201" version="1" lat="4.583" lon="-74.085">
+    <tag k="tourism" v="museum"/>
+    <tag k="name" v="Museo Vandalizado"/>
+  </node>
+  <node id="202" version="1" lat="4.584" lon="-74.084">
+    <tag k="amenity" v="theatre"/>
+    <tag k="name" v="Teatro Viejo Nombre Malo"/>
+  </node>
+  <way id="101" version="1">
+    <nd ref="1"/>
+    <nd ref="2"/>
+    <nd ref="3"/>
+  </way>
+  <way id="102" version="1">
+    <nd ref="3"/>
+    <nd ref="4"/>
+    <nd ref="1"/>
+  </way>
+  <way id="103" version="1">
+    <nd ref="5"/>
+    <nd ref="6"/>
+    <nd ref="7"/>
+    <nd ref="5"/>
+  </way>
+  <way id="104" version="1">
+    <nd ref="9"/>
+    <nd ref="10"/>
+    <nd ref="11"/>
+    <nd ref="12"/>
+    <nd ref="9"/>
+  </way>
+  <way id="110" version="1">
+    <nd ref="20"/>
+    <nd ref="21"/>
+    <nd ref="22"/>
+    <nd ref="23"/>
+    <nd ref="20"/>
+    <tag k="amenity" v="university"/>
+    <tag k="name" v="Facultad de Odontología"/>
+  </way>
+  <way id="130" version="1">
+    <nd ref="30"/>
+    <nd ref="31"/>
+    <nd ref="32"/>
+    <nd ref="33"/>
+    <nd ref="30"/>
+    <tag k="leisure" v="park"/>
+    <tag k="name" v="Parque Grande"/>
+  </way>
+  <way id="131" version="1">
+    <nd ref="34"/>
+    <nd ref="35"/>
+    <nd ref="36"/>
+    <nd ref="37"/>
+    <nd ref="34"/>
+    <tag k="leisure" v="park"/>
+    <tag k="name" v="Parque Chiquito"/>
+  </way>
+  <way id="140" version="1">
+    <nd ref="42"/>
+    <nd ref="43"/>
+    <nd ref="44"/>
+    <nd ref="45"/>
+    <nd ref="42"/>
+    <tag k="amenity" v="events_venue"/>
+    <tag k="name" v="Salón de eventos Luna"/>
+  </way>
+  <way id="141" version="1">
+    <nd ref="46"/>
+    <nd ref="47"/>
+    <nd ref="48"/>
+    <nd ref="49"/>
+    <nd ref="46"/>
+    <tag k="amenity" v="exhibition_centre"/>
+    <tag k="name" v="Recinto Ferial"/>
+  </way>
+  <way id="173" version="1">
+    <nd ref="38"/>
+    <nd ref="39"/>
+    <nd ref="40"/>
+    <nd ref="41"/>
+    <nd ref="38"/>
+    <tag k="leisure" v="park"/>
+    <tag k="name" v="Parque"/>
+  </way>
+  <way id="181" version="1">
+    <nd ref="50"/>
+    <nd ref="51"/>
+    <nd ref="52"/>
+    <nd ref="53"/>
+    <nd ref="50"/>
+    <tag k="shop" v="mall"/>
+    <tag k="name" v="Centro Comercial Twin"/>
+  </way>
+  <way id="200" version="1">
+    <nd ref="54"/>
+    <nd ref="55"/>
+    <nd ref="56"/>
+    <nd ref="57"/>
+    <nd ref="54"/>
+    <tag k="amenity" v="bus_station"/>
+    <tag k="name" v="Terminal Central"/>
+  </way>
+  <relation id="100" version="1">
+    <member type="way" ref="101" role="outer"/>
+    <member type="way" ref="102" role="outer"/>
+    <member type="way" ref="103" role="outer"/>
+    <member type="way" ref="104" role="inner"/>
+    <tag k="type" v="multipolygon"/>
+    <tag k="amenity" v="university"/>
+    <tag k="name" v="Universidad Grande"/>
+    <tag k="alt_name" v="Universidad G."/>
+    <tag k="short_name" v="UG"/>
+    <tag k="wikidata" v="Q100"/>
+  </relation>
+</osm>

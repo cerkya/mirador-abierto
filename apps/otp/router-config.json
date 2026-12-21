@@ -1,0 +1,30 @@
+{
+  "server": { "apiProcessingTimeout": "10s" },
+  "routingDefaults": { "locale": "es" },
+  "updaters": [
+    {
+      "type": "stop-time-updater",
+      "feedId": "tm",
+      "url": "${MIRADOR_RELAY_URL}/tm/tripupdates.pb",
+      "headers": { "x-relay-token": "${MIRADOR_RELAY_TOKEN}" },
+      "frequency": "30s",
+      "forwardsDelayPropagationType": "default",
+      "backwardsDelayPropagationType": "required-no-data"
+    },
+    {
+      "type": "real-time-alerts",
+      "feedId": "tm",
+      "url": "${MIRADOR_RELAY_URL}/tm/alerts.pb",
+      "headers": { "x-relay-token": "${MIRADOR_RELAY_TOKEN}" },
+      "frequency": "30s"
+    },
+    {
+      "type": "vehicle-positions",
+      "feedId": "tm",
+      "url": "${MIRADOR_RELAY_URL}/tm/positions.pb",
+      "headers": { "x-relay-token": "${MIRADOR_RELAY_TOKEN}" },
+      "frequency": "30s",
+      "features": ["position", "stop-position"]
+    }
+  ]
+}

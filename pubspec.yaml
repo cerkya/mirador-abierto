@@ -1,0 +1,11 @@
+name: mirador_workspace
+description: Pub workspace of the Mirador app and its shared packages.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.12.1
+
+workspace:
+  - app
+  - packages/core
+  - packages/core_ui

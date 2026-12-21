@@ -1,0 +1,27 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # Swift Package Manager checks its dependencies out INTO the project, at
+  # build/ios/SourcePackages/checkouts/. Some of them ship Dart (flutterfire's
+  # own test drivers, for one), so `flutter analyze` at the root started
+  # reporting 13020 issues — every single one in third-party code we neither
+  # own nor compile. Left in place it makes the analyzer useless as a signal
+  # and turns CI red for reasons no one can act on.
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    always_declare_return_types: true
+    unawaited_futures: true
+    avoid_dynamic_calls: true
+    prefer_final_locals: true
+    directives_ordering: true
+    require_trailing_commas: true

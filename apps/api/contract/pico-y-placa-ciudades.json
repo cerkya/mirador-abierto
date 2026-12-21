@@ -1,0 +1,24 @@
+{
+  "ciudades": [
+    {
+      "municipio": "11001",
+      "ciudad": "Bogotá"
+    },
+    {
+      "municipio": "54001",
+      "ciudad": "Cúcuta"
+    },
+    {
+      "municipio": "54261",
+      "ciudad": "Cúcuta"
+    },
+    {
+      "municipio": "54405",
+      "ciudad": "Cúcuta"
+    },
+    {
+      "municipio": "54874",
+      "ciudad": "Cúcuta"
+    }
+  ]
+}

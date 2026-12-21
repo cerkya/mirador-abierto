@@ -1,0 +1,337 @@
+{
+  "fuentes": [
+    {
+      "id": "rues-c82u-588k",
+      "nombre": "Registro Único Empresarial (RUES)",
+      "entidad": "Confecámaras",
+      "url": "https://www.datos.gov.co/d/c82u-588k",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": "2026-11-29T05:00:00.000Z",
+      "filas": 1234
+    },
+    {
+      "id": "rues-nb3d-v3n7",
+      "nombre": "Registro Único Empresarial (RUES), matrículas",
+      "entidad": "Confecámaras",
+      "url": "https://www.datos.gov.co/d/nb3d-v3n7",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "superfinanciera-sr9n-792w",
+      "nombre": "Entidades vigiladas por la Superfinanciera",
+      "entidad": "Superintendencia Financiera de Colombia",
+      "url": "https://www.datos.gov.co/d/sr9n-792w",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "invima-cum-i7cb-raxc",
+      "nombre": "Código Único de Medicamentos (CUM)",
+      "entidad": "INVIMA",
+      "url": "https://www.datos.gov.co/d/i7cb-raxc",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "invima-cum-vencidos-vwwf-4ftk",
+      "nombre": "Código Único de Medicamentos vencidos",
+      "entidad": "INVIMA",
+      "url": "https://www.datos.gov.co/d/vwwf-4ftk",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "secop-ii-jbjy-vk9h",
+      "nombre": "SECOP II, contratos electrónicos",
+      "entidad": "Colombia Compra Eficiente",
+      "url": "https://www.datos.gov.co/d/jbjy-vk9h",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "secop-multas-it5q-hg94",
+      "nombre": "Multas y sanciones en contratos públicos",
+      "entidad": "Colombia Compra Eficiente",
+      "url": "https://www.datos.gov.co/d/it5q-hg94",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "superfinanciera-32sa-8pi3",
+      "nombre": "Tasa de Cambio Representativa del Mercado (TRM)",
+      "entidad": "Superintendencia Financiera de Colombia",
+      "url": "https://www.datos.gov.co/d/32sa-8pi3",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "diaria",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "superfinanciera-pare-7x5i",
+      "nombre": "Tasa de interés bancario corriente y de usura",
+      "entidad": "Superintendencia Financiera de Colombia",
+      "url": "https://www.datos.gov.co/d/pare-7x5i",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "mensual",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "supersolidaria-kg2d-yfyg",
+      "nombre": "Entidades del sector solidario",
+      "entidad": "Superintendencia de la Economía Solidaria",
+      "url": "https://www.datos.gov.co/d/kg2d-yfyg",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "fogacoop-atd2-5jyz",
+      "nombre": "Cooperativas inscritas en Fogacoop",
+      "entidad": "Fondo de Garantías de Entidades Cooperativas",
+      "url": "https://www.datos.gov.co/d/atd2-5jyz",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "fogafin-j54b-d3i3",
+      "nombre": "Entidades inscritas en Fogafín",
+      "entidad": "Fogafín",
+      "url": "https://www.datos.gov.co/d/j54b-d3i3",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "sic-73dx-n59j",
+      "nombre": "Sanciones en firme de protección al consumidor",
+      "entidad": "Superintendencia de Industria y Comercio",
+      "url": "https://www.datos.gov.co/d/73dx-n59j",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "reps-c36g-9fc2",
+      "nombre": "Registro Especial de Prestadores de Servicios de Salud (REPS), sedes",
+      "entidad": "Ministerio de Salud y Protección Social",
+      "url": "https://www.datos.gov.co/d/c36g-9fc2",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "transmilenio-paraderos-zonales",
+      "nombre": "Paraderos zonales del SITP",
+      "entidad": "TRANSMILENIO S.A.",
+      "url": "https://datosabiertos-transmilenio.hub.arcgis.com/datasets/70b111e96b514bdfb36a7eb532d0eb4f_0",
+      "licencia": "CC BY 4.0",
+      "atribucion": "Fuente: TRANSMILENIO S.A: www.transmilenio.gov.co",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "transmilenio-estaciones-troncales",
+      "nombre": "Estaciones troncales de TransMilenio",
+      "entidad": "TRANSMILENIO S.A.",
+      "url": "https://datosabiertos-transmilenio.hub.arcgis.com/datasets/5365d814bbdd4062a59234eea7d70db7_2",
+      "licencia": "CC BY 4.0",
+      "atribucion": "Fuente: TRANSMILENIO S.A: www.transmilenio.gov.co",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "bogota-zonas-wifi",
+      "nombre": "Conectividad pública gratuita a internet (zonas WiFi)",
+      "entidad": "Secretaría General de la Alcaldía Mayor de Bogotá",
+      "url": "https://datosabiertos.bogota.gov.co/dataset/conectividad-publica-gratuita-a-internet",
+      "licencia": "CC BY 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "pereira-zonas-wifi",
+      "nombre": "Zonas WIFI gratuitas en la ciudad de Pereira",
+      "entidad": "Alcaldía de Pereira",
+      "url": "https://www.datos.gov.co/d/ffwn-j5cw",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "bucaramanga-zonas-wifi",
+      "nombre": "Servicio de conectividad zonas WiFi",
+      "entidad": "Alcaldía de Bucaramanga",
+      "url": "https://www.datos.gov.co/d/9n9m-2dqq",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "cali-zonas-wifi",
+      "nombre": "Zonas Wi-Fi de Cali",
+      "entidad": "Alcaldía de Santiago de Cali",
+      "url": "https://datos.cali.gov.co/dataset/informacion-general-de-zonas-wi-fi-de-cali",
+      "licencia": null,
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "zipaquira-zonas-wifi",
+      "nombre": "Zonas WIFI",
+      "entidad": "Alcaldía de Zipaquirá",
+      "url": "https://www.datos.gov.co/d/2seq-65bi",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "acacias-zonas-wifi",
+      "nombre": "Zonas Wifi Gratis Municipio de Acacías",
+      "entidad": "Alcaldía de Acacías",
+      "url": "https://www.datos.gov.co/d/r7mn-ty3w",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "itagui-zonas-wifi",
+      "nombre": "Puntos de Conectividad Itagüí Inteligente Digital",
+      "entidad": "Alcaldía de Itagüí",
+      "url": "https://www.datos.gov.co/d/qa8v-6ivg",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "ibague-zonas-wifi",
+      "nombre": "Reporte ubicacion Zonas wifi Municipio Ibague a 2023",
+      "entidad": "Alcaldía de Ibagué",
+      "url": "https://www.datos.gov.co/d/wtm6-uphs",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "puerto-gaitan-zonas-wifi",
+      "nombre": "Mapa de zonas Wifi del municipio",
+      "entidad": "Alcaldía de Puerto Gaitán",
+      "url": "https://www.datos.gov.co/d/9m8p-xnb2",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "valle-del-cauca-zonas-wifi",
+      "nombre": "Zonas WiFi en el Departamento del Valle del Cauca",
+      "entidad": "Gobernación de Valle del Cauca",
+      "url": "https://www.datos.gov.co/d/8zhi-vkbj",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "risaralda-zonas-wifi",
+      "nombre": "Zonas WiFi Gratuitas del Departamento de Risaralda",
+      "entidad": "Gobernación de Risaralda",
+      "url": "https://www.datos.gov.co/d/52st-rqi9",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "casanare-zonas-wifi",
+      "nombre": "Zonas Wifi gratuitas en el Departamento de Casanare",
+      "entidad": "Gobernación de Casanare",
+      "url": "https://www.datos.gov.co/d/hvbw-s5i3",
+      "licencia": "CC BY-SA 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "osm-lugares-bogota",
+      "nombre": "Lugares de Bogotá y Soacha (OpenStreetMap)",
+      "entidad": "Colaboradores de OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licencia": "ODbL 1.0",
+      "atribucion": "© colaboradores de OpenStreetMap",
+      "frecuencia": "semanal",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "bogota-red-biciusuarios",
+      "nombre": "Red Biciusuarios de Bogotá D.C. (ciclorrutas)",
+      "entidad": "Instituto de Desarrollo Urbano (IDU)",
+      "url": "https://datosabiertos.bogota.gov.co/dataset/red-biciusuarios-bogota-d-c",
+      "licencia": "CC BY 4.0",
+      "frecuencia": "nocturna",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "rmcab-aire",
+      "nombre": "Red de Monitoreo de Calidad del Aire de Bogotá (RMCAB)",
+      "entidad": "Secretaría Distrital de Ambiente",
+      "url": "https://rmcab.ambientebogota.gov.co/",
+      "licencia": null,
+      "frecuencia": "horaria",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "corabastos-boletin",
+      "nombre": "Boletín diario de precios mayoristas",
+      "entidad": "Corabastos",
+      "url": "https://www.corabastos.com.co/",
+      "licencia": null,
+      "frecuencia": "diaria",
+      "ultimaImportacion": null,
+      "filas": null
+    },
+    {
+      "id": "dane-sipsa",
+      "nombre": "SIPSA, precios mayoristas de alimentos",
+      "entidad": "DANE",
+      "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/agropecuario/sistema-de-informacion-de-precios-sipsa",
+      "licencia": null,
+      "frecuencia": "diaria",
+      "ultimaImportacion": null,
+      "filas": null
+    }
+  ]
+}

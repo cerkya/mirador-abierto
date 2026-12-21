@@ -1,0 +1,31 @@
+{
+  "fuente": {
+    "nombre": "Red de Monitoreo de Calidad del Aire de Bogotá (RMCAB)",
+    "entidad": "Secretaría Distrital de Ambiente",
+    "url": "https://rmcab.ambientebogota.gov.co/"
+  },
+  "contaminante": "PM2.5",
+  "periodo": "ultima-hora",
+  "estaciones": [
+    {
+      "id": "rmcab-12",
+      "nombre": "Kennedy",
+      "lat": 4.62505,
+      "lon": -74.161333,
+      "pm25": 8.1,
+      "hora": "2026-11-30T06:00:00-05:00",
+      "ica": 33,
+      "categoria": "buena"
+    },
+    {
+      "id": "rmcab-9",
+      "nombre": "Estacion 9",
+      "lat": 4.62505,
+      "lon": -74.161333,
+      "pm25": 38.3,
+      "hora": "2026-11-30T06:00:00-05:00",
+      "ica": 101,
+      "categoria": "danina-grupos-sensibles"
+    }
+  ]
+}

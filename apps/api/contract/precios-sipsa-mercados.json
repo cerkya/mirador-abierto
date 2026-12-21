@@ -1,0 +1,13 @@
+{
+  "fuente": "dane-sipsa",
+  "mercados": [
+    {
+      "municipioId": "05001",
+      "municipio": "MEDELLÍN",
+      "departamento": "ANTIOQUIA",
+      "fuenteId": 56,
+      "fuente": "Medellín, Central Mayorista de Antioquia",
+      "fecha": "2026-12-07"
+    }
+  ]
+}

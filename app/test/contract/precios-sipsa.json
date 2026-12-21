@@ -1,0 +1,22 @@
+{
+  "fuente": "dane-sipsa",
+  "municipioId": "05001",
+  "municipio": "MEDELLÍN",
+  "departamento": "ANTIOQUIA",
+  "mercados": [
+    {
+      "fuenteId": 56,
+      "fuente": "Medellín, Central Mayorista de Antioquia",
+      "fecha": "2026-12-07",
+      "items": [
+        {
+          "articulo": "Cebolla junca",
+          "grupo": "VERDURAS Y HORTALIZAS",
+          "minimoKg": 1200,
+          "maximoKg": 1500,
+          "promedioKg": 1350
+        }
+      ]
+    }
+  ]
+}

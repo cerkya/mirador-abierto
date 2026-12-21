@@ -1,0 +1,38 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pub
+    directories:
+      - /
+      - /app
+      - /packages/core
+      - /packages/core_ui
+    schedule:
+      interval: weekly
+  - package-ecosystem: uv
+    directories:
+      - /apps/imports
+      - /apps/prices
+      - /apps/otp
+    schedule:
+      interval: weekly
+  - package-ecosystem: docker
+    directories:
+      - /apps/api
+      - /apps/mcp
+      - /apps/imports
+      - /apps/prices
+      - /apps/otp
+    schedule:
+      interval: weekly
+  - package-ecosystem: gradle
+    directory: /app/android
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

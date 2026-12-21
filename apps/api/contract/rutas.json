@@ -1,0 +1,88 @@
+{
+  "fuente": "horario",
+  "generado": "2026-11-30T12:00:00.000Z",
+  "opciones": [
+    {
+      "sale": "2026-11-30T12:01:00.000Z",
+      "llega": "2026-11-30T12:29:00.000Z",
+      "transbordos": 1,
+      "caminata": 4,
+      "tramos": [
+        {
+          "tipo": "bus",
+          "ruta": "H75",
+          "hacia": "Estación Nueva",
+          "sube": {
+            "id": "troncal-07103",
+            "nombre": "Av. Chile",
+            "hora": "2026-11-30T12:01:00.000Z"
+          },
+          "baja": {
+            "nombre": "Estación Nueva",
+            "hora": "2026-11-30T12:12:00.000Z"
+          },
+          "paradas": 3
+        },
+        {
+          "tipo": "bus",
+          "ruta": "1-8",
+          "servicio": "alimentador",
+          "hacia": "Portal Norte",
+          "sube": {
+            "nombre": "Estación Nueva",
+            "hora": "2026-11-30T12:15:00.000Z"
+          },
+          "baja": {
+            "id": "troncal-02000",
+            "nombre": "Portal Norte",
+            "hora": "2026-11-30T12:25:00.000Z"
+          },
+          "paradas": 1
+        },
+        {
+          "tipo": "caminar",
+          "minutos": 4,
+          "metros": 300,
+          "hasta": {
+            "id": "troncal-02000",
+            "nombre": "Portal Norte"
+          }
+        }
+      ]
+    },
+    {
+      "sale": "2026-11-30T12:02:00.000Z",
+      "llega": "2026-11-30T12:30:00.000Z",
+      "transbordos": 0,
+      "caminata": 3,
+      "tramos": [
+        {
+          "tipo": "caminar",
+          "minutos": 3,
+          "metros": 210,
+          "hasta": {
+            "id": "troncal-07103",
+            "nombre": "Av. Chile"
+          }
+        },
+        {
+          "tipo": "bus",
+          "ruta": "B13",
+          "servicio": "troncal",
+          "hacia": "Portal Norte",
+          "sube": {
+            "id": "troncal-07103",
+            "nombre": "Av. Chile",
+            "hora": "2026-11-30T12:05:00.000Z"
+          },
+          "baja": {
+            "id": "troncal-02000",
+            "nombre": "Portal Norte",
+            "hora": "2026-11-30T12:30:00.000Z"
+          },
+          "paradas": 6
+        }
+      ]
+    }
+  ]
+}

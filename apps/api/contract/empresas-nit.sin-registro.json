@@ -1,0 +1,42 @@
+{
+  "empresa": null,
+  "veredicto": "none",
+  "fuentes": [
+    {
+      "id": "rues",
+      "nombre": "RUES · Cámara de Comercio",
+      "estado": "no_aparece",
+      "detalle": "No está en este registro."
+    },
+    {
+      "id": "superfinanciera",
+      "nombre": "Superfinanciera",
+      "estado": "no_aparece",
+      "detalle": "No está en este registro."
+    },
+    {
+      "id": "supersolidaria",
+      "nombre": "Supersolidaria",
+      "estado": "no_aparece",
+      "detalle": "No está en este registro."
+    },
+    {
+      "id": "fogafin",
+      "nombre": "Fogafín / Fogacoop · seguro de depósitos",
+      "estado": "no_aparece",
+      "detalle": "No está en este registro."
+    },
+    {
+      "id": "sic",
+      "nombre": "SIC · sanciones",
+      "estado": "ok",
+      "detalle": "No tiene multas registradas. Se busca solo por el nombre."
+    },
+    {
+      "id": "secop_multas",
+      "nombre": "SECOP · multas",
+      "estado": "ok",
+      "detalle": "No tiene multas registradas."
+    }
+  ]
+}

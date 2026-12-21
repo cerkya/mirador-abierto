@@ -1,0 +1,16 @@
+{
+  "name": "mirador",
+  "private": true,
+  "packageManager": "pnpm@10.24.0",
+  "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.16",
+    "husky": "^9.1.7",
+    "typescript": "catalog:"
+  }
+}

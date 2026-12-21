@@ -1,0 +1,32 @@
+{
+  "alias": {
+    "osm-r10307846": ["la nacho", "unal", "nacional"],
+    "osm-w40739535": ["la javeriana"],
+    "osm-r12923963": ["los andes"],
+    "osm-w24020167": ["el campín"],
+    "osm-w175759487": ["el dorado"],
+    "osm-w24020172": ["Movistar Arena"]
+  },
+  "incluir": {
+    "osm-w1324736700": "terminal",
+    "osm-w545980805": "terminal",
+    "osm-w1324739976": "terminal"
+  },
+  "agregar": [
+    { "id": "mirador-zona-t", "nombre": "Zona T", "tipo": "interes", "lat": 4.6677, "lon": -74.054 }
+  ],
+  "quitar": ["osm-w190507510"],
+  "renombrar": {},
+  "punto": {
+    "osm-r10307846": [4.637114, -74.079734]
+  },
+  "genericos": [
+    "parque",
+    "cai",
+    "auditorio",
+    "coliseo",
+    "salon comunal",
+    "unidad medica",
+    "venta ambulante"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "generado": "2026-11-30T12:00:00.000Z",
+  "novedades": [
+    {
+      "titulo": "Desvío de la ruta D20",
+      "efecto": "DETOUR",
+      "rutas": [
+        "D20"
+      ],
+      "desde": "2026-11-30T11:00:00.000Z"
+    },
+    {
+      "titulo": "Estación Calle 72 cerrada",
+      "detalle": "Por obras, usa la estación Calle 76.",
+      "efecto": "NO_SERVICE",
+      "rutas": [],
+      "desde": "2026-11-30T10:00:00.000Z",
+      "hasta": "2026-11-30T23:00:00.000Z"
+    }
+  ]
+}

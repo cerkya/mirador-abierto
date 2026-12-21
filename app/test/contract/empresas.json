@@ -1,0 +1,22 @@
+{
+  "resultados": [
+    {
+      "nit": "890903938",
+      "dv": "8",
+      "nombre": "BANCOLOMBIA S.A.",
+      "ciudad": "MEDELLIN",
+      "desde": "1945-01-24",
+      "estado": "ACTIVA",
+      "renovado": "2026"
+    },
+    {
+      "nit": "900123456",
+      "dv": null,
+      "nombre": "BANCOLOMBIA S.A.",
+      "ciudad": null,
+      "desde": null,
+      "estado": null,
+      "renovado": null
+    }
+  ]
+}

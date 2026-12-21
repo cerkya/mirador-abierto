@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS "secop_contratos_plata_ciudad_idx" ON "secop_contratos" USING btree ((translate(upper("ciudad"), 'ÁÉÍÓÚÜÑáéíóúüñ', 'AEIOUUNAEIOUUN')) text_pattern_ops, "fecha_de_firma") WHERE "orden" = 'Territorial';

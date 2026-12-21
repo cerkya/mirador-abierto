@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="precios_widget_titulo">Precios de Corabastos</string>
+    <string name="precios_widget_vacio">Abre Mirador para ver los precios de hoy.</string>
+    <string name="precios_widget_descripcion">Los precios de Corabastos del último boletín.</string>
+    <color name="precios_widget_fondo">#FFFFFFFF</color>
+    <color name="precios_widget_texto">#FF1A1A1A</color>
+    <color name="precios_widget_secundario">#FF555555</color>
+</resources>

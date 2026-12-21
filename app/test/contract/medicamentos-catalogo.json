@@ -1,0 +1,31 @@
+{
+  "generado": "2026-11-29T05:00:00.000Z",
+  "items": [
+    {
+      "registro": "INVIMA 2015M-004879-R3",
+      "producto": "RYTMONORM® 300 MG TABLETAS",
+      "titular": "LABORATORIOS FRANCO COLOMBIANO LAFRANCOL S.A.S",
+      "estado": "vigente",
+      "vence": "2030-05-01",
+      "principios": [
+        "PROPAFENONA CLORHIDRATO"
+      ],
+      "forma": "TABLETA CUBIERTA (GRAGEA)",
+      "via": "ORAL",
+      "presentaciones": [
+        "CAJA POR 10 TABLETAS EN BLISTER."
+      ]
+    },
+    {
+      "registro": "INVIMA M-000001",
+      "producto": "",
+      "titular": "",
+      "estado": "vencido",
+      "vence": null,
+      "principios": [],
+      "forma": null,
+      "via": null,
+      "presentaciones": []
+    }
+  ]
+}

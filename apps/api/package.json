@@ -1,0 +1,32 @@
+{
+  "name": "@mirador/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "node --env-file-if-exists=.env --import tsx/esm --watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node --env-file-if-exists=.env --import tsx/esm src/db/migrate.ts",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "keys:create": "node --env-file-if-exists=.env --import tsx/esm src/llaves/admin.ts create",
+    "keys:revoke": "node --env-file-if-exists=.env --import tsx/esm src/llaves/admin.ts revoke",
+    "keys:usage": "node --env-file-if-exists=.env --import tsx/esm src/llaves/admin.ts usage"
+  },
+  "dependencies": {
+    "@hono/node-server": "catalog:",
+    "drizzle-orm": "catalog:",
+    "hono": "catalog:",
+    "postgres": "catalog:",
+    "tsx": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "drizzle-kit": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

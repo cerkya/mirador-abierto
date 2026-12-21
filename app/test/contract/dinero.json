@@ -1,0 +1,33 @@
+{
+  "revisado": "2026-11-30T12:00:00.000Z",
+  "trm": {
+    "valor": 3486.37,
+    "fecha": "2026-12-10",
+    "vigenteHasta": "2026-12-10",
+    "fuente": {
+      "nombre": "Tasa de Cambio Representativa del Mercado (TRM)",
+      "url": "https://www.datos.gov.co/d/32sa-8pi3"
+    }
+  },
+  "tasas": {
+    "resolucion": "1908",
+    "vigenciaDesde": "2026-12-01",
+    "vigenciaHasta": "2026-12-31",
+    "fuente": {
+      "nombre": "Tasa de interés bancario corriente y de usura",
+      "url": "https://www.datos.gov.co/d/pare-7x5i"
+    },
+    "modalidades": [
+      {
+        "modalidad": "CONSUMO Y ORDINARIO",
+        "interesBancarioCorriente": 19.51,
+        "usura": 29.27
+      },
+      {
+        "modalidad": "MICROCREDITO",
+        "interesBancarioCorriente": 38.73,
+        "usura": 58.1
+      }
+    ]
+  }
+}

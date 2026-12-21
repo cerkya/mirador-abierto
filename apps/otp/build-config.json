@@ -1,0 +1,6 @@
+{
+  "transitServiceStart": "-P7D",
+  "transitServiceEnd": "P1Y",
+  "transitFeeds": [{ "type": "gtfs", "feedId": "tm", "source": "gtfs.zip" }],
+  "osm": [{ "source": "bogota.osm.pbf", "timeZone": "America/Bogota" }]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="medicamentos/" />
+    <exclude domain="file" path="obras/" />
+    <exclude domain="file" path="quejas/" />
+    <exclude domain="file" path="recordatorios/" />
+    <exclude domain="file" path="rutas/" />
+    <exclude domain="sharedpref" path="scheduled_notifications.xml" />
+</full-backup-content>

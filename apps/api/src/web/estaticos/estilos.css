@@ -1,0 +1,139 @@
+:root {
+  color-scheme: light dark;
+  --fondo: #ffffff;
+  --superficie: #f7f9fc;
+  --borde: #e7ecf3;
+  --texto: #081b3a;
+  --texto-2: #4a5564;
+  --primario: #1b6fd8;
+  --sobre-primario: #ffffff;
+  --ok: #0a7a50;
+  --ojo: #b45309;
+  --mal: #c0271b;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 125%;
+  line-height: 1.5;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #0b1426;
+    --superficie: #142138;
+    --borde: #24324a;
+    --texto: #eaf0f8;
+    --texto-2: #aab6c6;
+    --primario: #4d9fff;
+    --sobre-primario: #081b3a;
+    --ok: #3ccf8e;
+    --ojo: #f5b454;
+    --mal: #ff8a80;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main,
+header,
+footer {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: 1rem;
+}
+
+header {
+  font-weight: 700;
+  border-bottom: 1px solid var(--borde);
+}
+
+h1 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-top: 2rem;
+}
+
+dl {
+  display: grid;
+  gap: 0.25rem 1rem;
+}
+
+dt {
+  color: var(--texto-2);
+  font-size: 0.9rem;
+}
+
+dd {
+  margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-block: 1rem;
+}
+
+.ok {
+  color: var(--ok);
+}
+
+.ojo {
+  color: var(--ojo);
+}
+
+.mal {
+  color: var(--mal);
+}
+
+.boton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 12px;
+  background: var(--primario);
+  color: var(--sobre-primario);
+  font-weight: 700;
+  text-decoration: none;
+  margin-block: 1.5rem;
+}
+
+a {
+  color: var(--primario);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--primario);
+  outline-offset: 3px;
+}
+
+ul.lista {
+  list-style: none;
+  padding: 0;
+}
+
+ul.lista li {
+  border-bottom: 1px solid var(--borde);
+  padding-block: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.nota {
+  color: var(--texto-2);
+  font-size: 0.9rem;
+}

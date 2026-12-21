@@ -1,0 +1,18 @@
+{
+  "fuente": "en_vivo",
+  "generado": "2026-11-30T12:00:00.000Z",
+  "llegadas": [
+    {
+      "ruta": "D20",
+      "hacia": "Museo del Oro",
+      "minutos": 2,
+      "llega": "2026-11-30T12:02:00.000Z"
+    },
+    {
+      "ruta": "C15",
+      "hacia": "Portal Suba",
+      "minutos": 9,
+      "llega": "2026-11-30T12:09:00.000Z"
+    }
+  ]
+}

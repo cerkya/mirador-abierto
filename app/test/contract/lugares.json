@@ -1,0 +1,34 @@
+{
+  "generado": "2026-12-13T08:30:00.000Z",
+  "lugares": [
+    {
+      "id": "mirador-zona-t",
+      "nombre": "Zona T",
+      "tipo": "interes",
+      "lat": 4.6677,
+      "lon": -74.054
+    },
+    {
+      "id": "osm-n7661777476",
+      "nombre": "Chapinero",
+      "tipo": "barrio",
+      "lat": 4.636585,
+      "lon": -74.06502,
+      "alias": [
+        "UPZ Chapinero"
+      ]
+    },
+    {
+      "id": "osm-r10307846",
+      "nombre": "Universidad Nacional de Colombia",
+      "tipo": "universidad",
+      "lat": 4.637826,
+      "lon": -74.084724,
+      "radio": 600,
+      "alias": [
+        "la nacho",
+        "unal"
+      ]
+    }
+  ]
+}

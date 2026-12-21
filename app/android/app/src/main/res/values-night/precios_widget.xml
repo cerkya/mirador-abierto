@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="precios_widget_fondo">#FF1E1E1E</color>
+    <color name="precios_widget_texto">#FFF2F2F2</color>
+    <color name="precios_widget_secundario">#FFBDBDBD</color>
+</resources>

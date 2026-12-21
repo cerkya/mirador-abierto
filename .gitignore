@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+*.log
+__pycache__/
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+local.properties
+key.properties
+google-services.json
+GoogleService-Info.plist

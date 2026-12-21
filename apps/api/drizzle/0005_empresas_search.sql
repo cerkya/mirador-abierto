@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS "rues_matriculas_nombre_prefix_idx" ON "rues_matriculas" USING btree ((translate(upper("razon_social"), 'ÁÉÍÓÚÜÑáéíóúüñ', 'AEIOUUNAEIOUUN')) text_pattern_ops) WHERE "clase_identificacion" = 'NIT';

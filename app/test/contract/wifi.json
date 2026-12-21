@@ -1,0 +1,28 @@
+{
+  "generado": "2026-11-30T07:00:00.000Z",
+  "puntos": [
+    {
+      "id": "41",
+      "nombre": "Parque de los Novios",
+      "lat": 4.658123,
+      "lon": -74.071988,
+      "direccion": "Calle 63 # 45-10",
+      "fuente": "Secretaría General de la Alcaldía Mayor de Bogotá"
+    },
+    {
+      "id": "42",
+      "nombre": "Biblioteca El Tunal",
+      "lat": 4.658123,
+      "lon": -74.071988,
+      "fuente": "Secretaría General de la Alcaldía Mayor de Bogotá"
+    },
+    {
+      "id": "pereira:row-1",
+      "nombre": "ALTAGRACIA",
+      "lat": 4.740152,
+      "lon": -75.712668,
+      "direccion": "PARQUE PRINCIPAL ALTAGRACIA",
+      "fuente": "Alcaldía de Pereira"
+    }
+  ]
+}
