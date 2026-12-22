@@ -103,6 +103,15 @@ else
   echo "created function $NAME"
 fi
 
+RESERVED=5
+account_limit="$(aws_ lambda get-account-settings --query AccountLimit.ConcurrentExecutions --output text)"
+if ((account_limit - RESERVED >= 10)); then
+  aws_ lambda put-function-concurrency --function-name "$NAME" \
+    --reserved-concurrent-executions "$RESERVED" >/dev/null
+else
+  echo "the account allows $account_limit concurrent Lambda runs, too few to reserve $RESERVED for $NAME; ask AWS to raise the limit and deploy again" >&2
+fi
+
 if ! aws_ lambda get-function-url-config --function-name "$NAME" >/dev/null 2>&1; then
   aws_ lambda create-function-url-config --function-name "$NAME" --auth-type NONE \
     --output text --query FunctionUrl >/dev/null

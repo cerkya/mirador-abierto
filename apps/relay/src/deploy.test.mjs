@@ -87,6 +87,27 @@ describe('deploy.sh against a stub AWS CLI', () => {
     expect(again.calls.some((call) => call.includes('update-function-configuration'))).toBe(true);
   });
 
+  it('caps the function at 5 concurrent runs on every deploy', () => {
+    for (const run of [deploy(), deploy()]) {
+      expect(run.status).toBe(0);
+      const caps = run.calls.filter((call) => call.includes(' put-function-concurrency '));
+      expect(caps).toHaveLength(1);
+      expect(caps[0]).toContain('--function-name mirador-feed-relay');
+      expect(caps[0]).toContain('--reserved-concurrent-executions 5');
+    }
+  });
+
+  it('skips the cap with a warning when the account limit leaves no room for it', () => {
+    writeFileSync(join(dir, 'state', 'account-limit'), '10');
+    const run = deploy();
+    expect(run.status).toBe(0);
+    expect(run.calls.some((call) => call.includes('put-function-concurrency'))).toBe(false);
+    expect(run.stderr).toContain(
+      'the account allows 10 concurrent Lambda runs, too few to reserve 5 for mirador-feed-relay; ask AWS to raise the limit and deploy again',
+    );
+    expect(run.stdout).toMatch(/^Function URL: https:\/\/\S+$/m);
+  });
+
   it('keeps the token out of arguments and output, and removes its work directory', () => {
     const runs = [deploy(), deploy()];
     for (const run of runs) {

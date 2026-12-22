@@ -12,6 +12,18 @@ Mirador reúne en una app datos que el Estado ya publica pero que están dispers
 
 La app descarga los catálogos (paraderos, WiFi, ciclorrutas, lugares) y busca en ellos dentro del teléfono, así que no envía dónde estás; para las llegadas en vivo solo envía el código del paradero.
 
+<p>
+  <img src="docs/capturas/mercado.png" alt="Precios de Corabastos en Mirador" width="240">
+  <img src="docs/capturas/revisar-empresa.png" alt="Revisar una empresa en Mirador" width="240">
+</p>
+
+## Instalar (Android)
+
+- **Con Obtainium**, que avisa y actualiza cada vez que sale una versión nueva: [agregar Mirador a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/cerkya/mirador-abierto). Si el enlace no abre la app, en Obtainium toca «Add App» y pega `https://github.com/cerkya/mirador-abierto`.
+- **A mano**: descarga `mirador-vX.Y.Z.apk` de la [última versión](https://github.com/cerkya/mirador-abierto/releases/latest) y ábrelo. Android te pedirá permiso para instalar apps de esa fuente.
+
+Cada versión trae un archivo `.sha256` para comprobar que el APK es el publicado: `sha256sum -c mirador-vX.Y.Z.apk.sha256`.
+
 ## Estructura del repositorio
 
 | Ruta | Qué es |
@@ -88,6 +100,10 @@ Un build de debug no necesita nada más. Un build de release necesita tu propia 
 
 La analítica (PostHog) y Crashlytics solo funcionan en builds de release y solo si la persona lo acepta en la app. La analítica además necesita `--dart-define=POSTHOG_KEY=<clave>`; un build sin esa clave no envía eventos.
 
+### Publicar una versión
+
+`.github/workflows/release.yml` compila el APK firmado y lo publica en Releases cuando se sube una etiqueta `vX.Y.Z` igual a la versión de `app/pubspec.yaml`. Necesita, en el entorno `release` del repositorio, la llave de firma en base64 y sus datos: `ANDROID_SIGNING_KEY_BASE64`, `ANDROID_SIGNING_STORE_PASSWORD`, `ANDROID_SIGNING_KEY_ALIAS` y `ANDROID_SIGNING_KEY_PASSWORD`.
+
 ## Fuentes de datos
 
 Mirador muestra la fuente y la licencia de cada dato. `GET /v1/fuentes` lista los conjuntos que el servidor importa, con su licencia y su última importación; los GTFS de TransMilenio y la lista DIVIPOLA no están en esa respuesta, así que esta tabla los incluye.
@@ -146,6 +162,7 @@ Créditos de terceros incluidos en el repositorio:
 
 Mirador is a free, ad-free, open-source app for Colombia's open public data: live TransMilenio arrivals, timetables and routes, Bogotá's bike lanes, air quality, free WiFi zones, pico y placa, wholesale food prices, company, medicine and health-provider lookups, and public contracts. It needs no account; it searches downloaded catalogs on the phone, and for live arrivals it sends only the stop code.
 
+- Install on Android from [Releases](https://github.com/cerkya/mirador-abierto/releases/latest) or with Obtainium (add `https://github.com/cerkya/mirador-abierto`). Each release has a `.sha256` file to check the APK.
 - `app/` holds the Flutter app; `packages/` its shared Flutter packages; `apps/` the server (Node API, MCP server, Python importers, OpenTripPlanner image and an HTTP relay).
 - Server: `pnpm install`, `docker compose up -d db`, then `pnpm --filter @mirador/api dev`. Tests: `pnpm --filter @mirador/api test`.
 - App: `cd app && flutter pub get && flutter run`. Firebase is optional: the app builds without `google-services.json`, and the Firebase Gradle plugins apply only when that file exists. A release build needs your own signing key in `app/android/key.properties`; analytics need `--dart-define=POSTHOG_KEY=<key>`.

@@ -38,5 +38,7 @@ case "$call" in
   "logs describe-log-groups") if [ -f "$state/logs" ]; then echo 1; else echo 0; fi ;;
   "logs create-log-group") [ -f "$state/logs" ] && conflict; touch "$state/logs" ;;
   "logs put-retention-policy") [ -f "$state/logs" ] || missing ;;
+  "lambda get-account-settings") cat "$state/account-limit" 2>/dev/null || echo 1000 ;;
+  "lambda put-function-concurrency") [ -f "$state/function" ] || missing ;;
   *) echo "aws stub: unexpected call: $call" >&2; exit 99 ;;
 esac
