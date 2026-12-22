@@ -483,14 +483,17 @@ void main() {
     reloj = reloj.add(const Duration(hours: 23, minutes: 59));
     final segundo = archivo(cliente(), now: () => reloj);
     await segundo.cargar();
-    await pumpEventQueue();
+    await esperarQue(() => segundo.estado.value != SitiosEstado.cargando);
     expect(segundo.estado.value, SitiosEstado.listo);
     expect(captured, hasLength(1), reason: 'no request within a day');
 
     reloj = reloj.add(const Duration(minutes: 1));
     final tercero = archivo(cliente(notModified: true), now: () => reloj);
     await tercero.cargar();
-    await esperarQue(() => captured.length == 2);
+    await esperarQue(
+      () =>
+          captured.length == 2 && tercero.estado.value != SitiosEstado.cargando,
+    );
     expect(tercero.estado.value, SitiosEstado.listo);
     expect(tercero.sitios.value!.sitios, hasLength(3));
     expect(captured, hasLength(2));
@@ -501,7 +504,10 @@ void main() {
     reloj = reloj.add(const Duration(days: 9));
     final sinRed = archivo(cliente(offline: true), now: () => reloj);
     await sinRed.cargar();
-    await esperarQue(() => captured.length == 3);
+    await esperarQue(
+      () =>
+          captured.length == 3 && sinRed.estado.value != SitiosEstado.cargando,
+    );
     expect(
       sinRed.estado.value,
       SitiosEstado.listo,
@@ -515,7 +521,9 @@ void main() {
     ).writeAsStringSync('{"lugares": nope');
     final roto = archivo(cliente(), now: () => reloj);
     await roto.cargar();
-    await esperarQue(() => captured.length == 4);
+    await esperarQue(
+      () => captured.length == 4 && roto.estado.value != SitiosEstado.cargando,
+    );
     expect(roto.estado.value, SitiosEstado.listo);
     expect(captured.last.headers, isEmpty, reason: 'no ETag for a lost copy');
     for (final r in captured) {
