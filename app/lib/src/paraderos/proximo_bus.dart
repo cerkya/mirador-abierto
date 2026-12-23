@@ -277,6 +277,7 @@ class _RutaChip extends StatelessWidget {
       button: true,
       selected: selected,
       label: dicho,
+      onTap: onTap,
       excludeSemantics: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,

@@ -199,10 +199,11 @@ class _CkInputState extends State<CkInput> {
                     color: ck.textMuted,
                   ),
                 )
-              : widget.suffix ??
-                    (widget.invalid && widget.error == null
-                        ? Icon(CkIcons.error, size: 22, color: ck.accentError)
-                        : null),
+              : widget.suffix != null
+              ? Semantics(container: true, child: widget.suffix)
+              : (widget.invalid && widget.error == null
+                    ? Icon(CkIcons.error, size: 22, color: ck.accentError)
+                    : null),
           constraints: widget.multiline
               ? null
               : const BoxConstraints(minHeight: 52),

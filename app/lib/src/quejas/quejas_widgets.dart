@@ -249,6 +249,7 @@ class QuejaFila extends StatelessWidget {
     return Semantics(
       button: true,
       label: subtitulo == null ? titulo : '$titulo, $subtitulo',
+      onTap: onTap,
       excludeSemantics: true,
       child: InkWell(
         onTap: onTap,

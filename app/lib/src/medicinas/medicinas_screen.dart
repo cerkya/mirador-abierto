@@ -288,6 +288,7 @@ class _CandidateRow extends StatelessWidget {
     return Semantics(
       button: true,
       label: '${medicina.producto}, $detalle',
+      onTap: onTap,
       excludeSemantics: true,
       child: MiradorCard(
         onTap: onTap,

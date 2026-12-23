@@ -295,6 +295,7 @@ class _SiNoResponden extends StatelessWidget {
           Semantics(
             button: true,
             label: tutelaEnlace,
+            onTap: onTutela,
             excludeSemantics: true,
             child: InkWell(
               onTap: onTutela,

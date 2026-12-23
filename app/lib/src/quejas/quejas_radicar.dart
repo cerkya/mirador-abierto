@@ -136,6 +136,7 @@ class _RadicarState extends State<Radicar> {
                 button: true,
                 label:
                     'Fecha en que la radicaste: ${fechaEnPalabras(state.fechaRadicacion, conDia: false)}',
+                onTap: _fecha,
                 excludeSemantics: true,
                 child: MiradorCard(
                   radius: 14,

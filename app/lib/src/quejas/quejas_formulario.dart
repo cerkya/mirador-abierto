@@ -51,6 +51,8 @@ class _FormularioState extends State<Formulario> {
     _escribir();
   }
 
+  void _alternarDatos() => setState(() => _datosAbiertos = !_datosAbiertos);
+
   @override
   Widget build(BuildContext context) {
     final state = widget.state;
@@ -133,9 +135,10 @@ class _FormularioState extends State<Formulario> {
                   if (resumen.isNotEmpty) resumen,
                   ?falta,
                 ].join('. '),
+                onTap: _alternarDatos,
                 excludeSemantics: true,
                 child: InkWell(
-                  onTap: () => setState(() => _datosAbiertos = !_datosAbiertos),
+                  onTap: _alternarDatos,
                   child: Padding(
                     padding: const EdgeInsets.symmetric(
                       horizontal: 16,

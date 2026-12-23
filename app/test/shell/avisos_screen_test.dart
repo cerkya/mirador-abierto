@@ -110,4 +110,17 @@ void main() {
     expect(find.text('Ajustes'), findsWidgets);
     expect(find.text('Pantalla'), findsOneWidget);
   });
+
+  testWidgets('a screen reader can press the link to Ajustes', (tester) async {
+    final handle = tester.ensureSemantics();
+    await openAvisos(tester);
+    await tester.ensureVisible(find.text('Elegir qué avisos recibo'));
+    await tester.pumpAndSettle();
+
+    tester.semantics.tap(find.semantics.byLabel('Elegir qué avisos recibo'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Pantalla'), findsOneWidget);
+    handle.dispose();
+  });
 }

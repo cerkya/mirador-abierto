@@ -277,6 +277,7 @@ class _CandidateRow extends StatelessWidget {
     return Semantics(
       button: true,
       label: detalle.isEmpty ? empresa.nombre : '${empresa.nombre}, $detalle',
+      onTap: onTap,
       excludeSemantics: true,
       child: MiradorCard(
         onTap: onTap,

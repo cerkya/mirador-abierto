@@ -74,6 +74,7 @@ class _Volver extends StatelessWidget {
         child: Semantics(
           button: true,
           label: 'Volver a Hoy',
+          onTap: () => Navigator.of(context).maybePop(),
           excludeSemantics: true,
           child: InkWell(
             onTap: () => Navigator.of(context).maybePop(),
@@ -221,13 +222,13 @@ class _QueRecibes extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Semantics(
+            container: true,
             button: true,
             label: avisosElegir,
+            onTap: () => _abrirAjustes(context),
             excludeSemantics: true,
             child: InkWell(
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(builder: (_) => const AjustesScreen()),
-              ),
+              onTap: () => _abrirAjustes(context),
               borderRadius: BorderRadius.circular(12),
               child: ConstrainedBox(
                 constraints: const BoxConstraints(minHeight: 48),
@@ -255,3 +256,7 @@ class _QueRecibes extends StatelessWidget {
     );
   }
 }
+
+Future<void> _abrirAjustes(BuildContext context) => Navigator.of(
+  context,
+).push(MaterialPageRoute<void>(builder: (_) => const AjustesScreen()));

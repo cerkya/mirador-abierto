@@ -1,4 +1,5 @@
 import os
+import time
 
 import psycopg
 import pytest
@@ -310,3 +311,27 @@ def test_a_normal_incremental_run_leaves_rows_with_the_same_data_alone(conn):
     stamp[0] = "2026-12-20T15:00:00.000Z"
     assert import_dataset(DS, store, client, None, page_size=10, log=lambda m: None) == 1
     assert versions(conn, "row-30") == before
+
+
+def test_only_one_connection_holds_the_imports_lock_until_it_closes(conn):
+    with psycopg.connect(conn.info.dsn, autocommit=True) as first:
+        assert PgStore(first).try_lock_imports() is True
+        with psycopg.connect(conn.info.dsn, autocommit=True) as second:
+            assert PgStore(second).try_lock_imports() is False
+    with psycopg.connect(conn.info.dsn, autocommit=True) as later:
+        store = PgStore(later)
+        deadline = time.monotonic() + 2
+        while not store.try_lock_imports():
+            assert time.monotonic() < deadline
+            time.sleep(0.05)
+
+
+def test_latest_run_returns_the_newest_run_of_the_source(conn):
+    store = PgStore(conn)
+    conn.execute("delete from import_runs")
+    assert store.latest_run(DS.source_id) is None
+    store.finish_run(store.start_run(DS.source_id), "ok", rows=1)
+    store.start_run("rues-c82u-588k")
+    store.finish_run(store.start_run(DS.source_id), "failed", error="boom")
+    status, started_at = store.latest_run(DS.source_id)
+    assert status == "failed" and started_at.tzinfo is not None

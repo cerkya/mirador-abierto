@@ -614,6 +614,7 @@ class _StationRow extends StatelessWidget {
     return Semantics(
       button: true,
       label: address == null ? station.nombre : '${station.nombre}, $address',
+      onTap: onTap,
       excludeSemantics: true,
       child: CkCard(
         onTap: onTap,
