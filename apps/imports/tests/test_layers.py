@@ -1,3 +1,6 @@
+from datetime import UTC, datetime, timedelta
+from zoneinfo import ZoneInfo
+
 import httpx
 import pytest
 
@@ -343,8 +346,21 @@ def test_layers_do_not_share_ids_or_tables_with_the_socrata_datasets():
     assert len(set(tables)) == len(tables)
 
 
-def run_main(monkeypatch, argv, layer_result=1):
+class CliStore:
+    def __init__(self, locked=False, runs=None):
+        self.locked = locked
+        self.runs = runs or {}
+
+    def try_lock_imports(self):
+        return not self.locked
+
+    def latest_run(self, source_id):
+        return self.runs.get(source_id)
+
+
+def run_main(monkeypatch, argv, layer_result=1, store=None):
     calls = []
+    store = store or CliStore()
 
     class Conn:
         def __enter__(self):
@@ -355,7 +371,7 @@ def run_main(monkeypatch, argv, layer_result=1):
 
     monkeypatch.setenv("DATABASE_URL", "postgres://x")
     monkeypatch.setattr(cli.psycopg, "connect", lambda *a, **k: Conn())
-    monkeypatch.setattr(cli, "PgStore", lambda conn: "store")
+    monkeypatch.setattr(cli, "PgStore", lambda conn: store)
     monkeypatch.setattr(
         cli, "import_dataset", lambda ds, *a, **k: calls.append(("dataset", ds.source_id)) or 1
     )
@@ -409,6 +425,82 @@ def test_the_exit_code_is_1_when_a_layer_fails(monkeypatch):
     assert calls == [("layer", "transmilenio-paraderos-zonales")]
 
 
+BOGOTA = ZoneInfo("America/Bogota")
+NIGHTLY_RUN = datetime(2026, 12, 22, 2, 0, 30, tzinfo=BOGOTA)
+
+
+def bogota(day, hour, minute=0):
+    return datetime(2026, 12, day, hour, minute, tzinfo=BOGOTA)
+
+
+def since_nightly(seconds):
+    return cli.last_nightly(datetime.now(UTC)) + timedelta(seconds=seconds)
+
+
+def test_the_catch_up_boundary_is_the_most_recent_02_00_in_bogota():
+    assert cli.last_nightly(bogota(23, 1, 59)) == bogota(22, 2)
+    assert cli.last_nightly(bogota(23, 2)) == bogota(23, 2)
+    assert cli.last_nightly(bogota(22, 4)) == bogota(22, 2)
+    assert cli.last_nightly(bogota(22, 22)) == bogota(22, 2)
+    assert cli.last_nightly(bogota(22, 7).astimezone(UTC)) == bogota(22, 2)
+
+
+def test_a_nightly_ok_run_at_02_00_30_counts_until_the_next_02_00():
+    ok = ("ok", NIGHTLY_RUN)
+    assert cli.up_to_date(ok, bogota(22, 4)) is True
+    assert cli.up_to_date(ok, bogota(22, 22)) is True
+    assert cli.up_to_date(ok, bogota(23, 1, 59)) is True
+    assert cli.up_to_date(ok, bogota(23, 2)) is False
+    assert cli.up_to_date(("failed", NIGHTLY_RUN), bogota(22, 4)) is False
+    assert cli.up_to_date(("running", NIGHTLY_RUN), bogota(22, 4)) is False
+    assert cli.up_to_date(None, bogota(22, 4)) is False
+
+
+def test_a_run_exits_0_without_importing_anything_while_another_holds_the_lock(monkeypatch, capsys):
+    code, calls = run_main(monkeypatch, [], store=CliStore(locked=True))
+    assert (code, calls) == (0, [])
+    assert capsys.readouterr().out == "another import is running\n"
+
+
+def test_catch_up_skips_a_source_whose_latest_run_is_ok_since_the_last_nightly(monkeypatch, capsys):
+    store = CliStore(runs={"transmilenio-estaciones-troncales": ("ok", since_nightly(30))})
+    argv = ["--catch-up", "--dataset", "transmilenio-estaciones-troncales"]
+    code, calls = run_main(monkeypatch, argv, store=store)
+    assert (code, calls) == (0, [])
+    assert capsys.readouterr().out == "transmilenio-estaciones-troncales: up to date\n"
+
+
+def test_catch_up_runs_a_source_whose_latest_run_failed_is_running_is_older_or_missing(
+    monkeypatch, capsys
+):
+    store = CliStore(
+        runs={
+            "transmilenio-estaciones-troncales": ("ok", since_nightly(30)),
+            "transmilenio-paraderos-zonales": ("failed", since_nightly(30)),
+            "secop-ii-jbjy-vk9h": ("running", since_nightly(30)),
+            "secop-multas-it5q-hg94": ("ok", since_nightly(-1)),
+        }
+    )
+    code, calls = run_main(monkeypatch, ["--catch-up"], store=store)
+    assert code == 0
+    sources = [s for _, s in calls]
+    assert "transmilenio-estaciones-troncales" not in sources
+    assert sources == [
+        *(s for s in LAYERS if s != "transmilenio-estaciones-troncales"),
+        "bogota-red-biciusuarios",
+        *WIFI_SOURCES,
+        *DATASETS,
+    ]
+    assert "transmilenio-estaciones-troncales: up to date\n" in capsys.readouterr().out
+
+
+def test_without_catch_up_every_selected_source_runs_even_when_recently_ok(monkeypatch):
+    store = CliStore(runs={s: ("ok", since_nightly(30)) for s in [*LAYERS, *DATASETS]})
+    code, calls = run_main(monkeypatch, [], store=store)
+    assert code == 0
+    assert [s for _, s in calls] == [*LAYERS, "bogota-red-biciusuarios", *WIFI_SOURCES, *DATASETS]
+
+
 def test_layers_and_wifi_still_write_the_five_stop_columns():
     store = FakeStore()
     for layer, make in [(ZONAL, zonal), (TRONCAL, troncal), (WIFI, wifi)]:
@@ -423,3 +515,9 @@ def test_layers_and_wifi_still_write_the_five_stop_columns():
     assert import_wifi(source, store, respond([pereira]), sleep=no_sleep) == 1
     assert store.columns == [("codigo", "nombre", "direccion", "latitud", "longitud")] * 4
     assert set(store.replaced[-1][1][0]) == {"codigo", "nombre", "direccion", "latitud", "longitud"}
+
+
+def test_an_ok_run_reported_in_utc_still_counts_against_the_bogota_nightly():
+    now = datetime(2026, 12, 22, 15, 0, tzinfo=UTC)
+    assert cli.up_to_date(("ok", datetime(2026, 12, 22, 7, 0, 30, tzinfo=UTC)), now) is True
+    assert cli.up_to_date(("ok", datetime(2026, 12, 22, 6, 59, 59, tzinfo=UTC)), now) is False

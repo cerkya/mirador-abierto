@@ -100,6 +100,7 @@ class _BotonNueva extends StatelessWidget {
     return Semantics(
       button: true,
       label: nuevaQuejaTitulo,
+      onTap: onTap,
       excludeSemantics: true,
       child: Material(
         color: tokens.chosen,
@@ -200,6 +201,7 @@ class _Como extends StatelessWidget {
               child: Semantics(
                 button: true,
                 label: 'Cómo pedir una tutela',
+                onTap: cubit.verTutela,
                 excludeSemantics: true,
                 child: MiradorCard(
                   radius: 12,

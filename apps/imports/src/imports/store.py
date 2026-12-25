@@ -1,3 +1,5 @@
+from datetime import datetime
+
 import psycopg
 from psycopg import sql
 
@@ -5,6 +7,8 @@ from .datasets import Dataset, Row
 from .geocode import Cached, Sede
 from .layers import COLUMNS
 from .runner import Checkpoint
+
+IMPORTS_LOCK = 7_301_202_612
 
 
 class PgStore:
@@ -101,6 +105,16 @@ class PgStore:
             " set_at = now()",
             (source_id, value),
         )
+
+    def try_lock_imports(self) -> bool:
+        return self.conn.execute("select pg_try_advisory_lock(%s)", (IMPORTS_LOCK,)).fetchone()[0]
+
+    def latest_run(self, source_id: str) -> tuple[str, datetime] | None:
+        return self.conn.execute(
+            "select status, started_at from import_runs where source_id = %s"
+            " order by id desc limit 1",
+            (source_id,),
+        ).fetchone()
 
     def start_run(self, source_id: str) -> int:
         self.conn.execute(

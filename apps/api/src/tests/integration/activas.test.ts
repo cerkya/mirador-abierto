@@ -4,6 +4,7 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { createApp } from '../../app.js';
 import { createActivasDeps } from '../../db/activas.js';
 import { createDb } from '../../db/client.js';
+import { ACTIVAS_POR_MINUTO_PREDETERMINADO } from '../../llaves/limites.js';
 import { sinAire } from '../aire-fakes.js';
 import { sinClinicas } from '../clinicas-fakes.js';
 import { sinEmpresas } from '../empresas-fakes.js';
@@ -18,22 +19,24 @@ import { adminUrl } from './database-url.js';
 const testUrl = adminUrl.replace(/\/[^/]*$/, '/mirador_activas_test');
 const { db, sql } = createDb(testUrl);
 const reloj = { ahora: new Date('2026-12-15T12:00:00Z') };
-const app = createApp({
-  version: 't',
-  checkDb: async () => true,
-  latestRuns: async () => new Map(),
-  aire: sinAire,
-  clinicas: sinClinicas,
-  empresas: sinEmpresas,
-  medicamentos: sinMedicamentos,
-  obras: sinObras,
-  paraderos: sinParaderos,
-  plata: sinPlata,
-  precios: sinPrecios,
-  wifi: sinWifi,
-  activas: createActivasDeps(db),
-  now: () => reloj.ahora,
-});
+const nuevaApp = () =>
+  createApp({
+    version: 't',
+    checkDb: async () => true,
+    latestRuns: async () => new Map(),
+    aire: sinAire,
+    clinicas: sinClinicas,
+    empresas: sinEmpresas,
+    medicamentos: sinMedicamentos,
+    obras: sinObras,
+    paraderos: sinParaderos,
+    plata: sinPlata,
+    precios: sinPrecios,
+    wifi: sinWifi,
+    activas: createActivasDeps(db),
+    now: () => reloj.ahora,
+  });
+let app = nuevaApp();
 
 const activa = () => app.request('/v1/activa', { method: 'POST' });
 const filas = () => sql`select mes, total from instalaciones_activas_mes order by mes`;
@@ -49,6 +52,7 @@ beforeAll(async () => {
 beforeEach(async () => {
   await sql`delete from instalaciones_activas_mes`;
   reloj.ahora = new Date('2026-12-15T12:00:00Z');
+  app = nuevaApp();
 });
 
 afterAll(async () => {
@@ -75,8 +79,10 @@ describe('instalaciones_activas_mes with Postgres', () => {
   });
 
   it('counts concurrent calls without losing any', async () => {
-    await Promise.all(Array.from({ length: 20 }, activa));
-    expect(await filas()).toMatchObject([{ mes: '2026-12', total: 20 }]);
+    await Promise.all(Array.from({ length: ACTIVAS_POR_MINUTO_PREDETERMINADO }, activa));
+    expect(await filas()).toMatchObject([
+      { mes: '2026-12', total: ACTIVAS_POR_MINUTO_PREDETERMINADO },
+    ]);
   });
 
   it('stores only the month and the total', async () => {

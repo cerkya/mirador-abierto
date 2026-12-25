@@ -31,6 +31,42 @@ void main() {
     expect(taps, 1);
   });
 
+  testWidgets('a screen reader can press each of two suffix buttons', (
+    tester,
+  ) async {
+    final handle = tester.ensureSemantics();
+    final pressed = <String>[];
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: CkTheme.light,
+        home: Scaffold(
+          body: CkInput(
+            label: 'Monto',
+            suffix: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (final name in ['Bajar', 'Subir'])
+                  Semantics(
+                    button: true,
+                    label: name,
+                    onTap: () => pressed.add(name),
+                    excludeSemantics: true,
+                    child: const Icon(CkIcons.add),
+                  ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+
+    tester.semantics.tap(find.semantics.byLabel('Bajar'));
+    tester.semantics.tap(find.semantics.byLabel('Subir'));
+
+    expect(pressed, ['Bajar', 'Subir']);
+    handle.dispose();
+  });
+
   testWidgets('no suffix by default', (tester) async {
     await tester.pumpWidget(
       MaterialApp(

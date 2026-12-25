@@ -521,7 +521,12 @@ def run_main(monkeypatch, argv, wifi_result=1):
 
     monkeypatch.setenv("DATABASE_URL", "postgres://x")
     monkeypatch.setattr(cli.psycopg, "connect", lambda *a, **k: Conn())
-    monkeypatch.setattr(cli, "PgStore", lambda conn: "store")
+
+    class Store:
+        def try_lock_imports(self):
+            return True
+
+    monkeypatch.setattr(cli, "PgStore", lambda conn: Store())
     monkeypatch.setattr(cli, "import_dataset", lambda ds, *a, **k: calls.append(ds.source_id) or 1)
     monkeypatch.setattr(
         cli, "import_layer", lambda layer, *a, **k: calls.append(layer.source_id) or 1
